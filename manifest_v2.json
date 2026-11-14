@@ -1,0 +1,63 @@
+{
+  "item": {
+    "id": "979834306768",
+    "restype": "watchface",
+    "name": "剧院 OPERA MARQUEE",
+    "description": "OPERA MARQUEE_剧院_彩色灯泡点阵\n做了点状效果的动画尝试, 自取\n目前支持小米手环 10 / 11 / 9 Pro / 10 Pro\n想看动态效果、AOD 和使用方法, 可以移步小红书 @叫我Brin就好",
+    "preview": [
+      "media/03-preview-product.png",
+      "media/04-preview-seconds.png",
+      "media/05-preview-wake.png"
+    ],
+    "icon": "media/01-icon.png",
+    "cover": "media/02-cover.png",
+    "author": [
+      {
+        "name": "brin",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "在小红书查看动态表盘",
+      "url": "https://xhslink.cn/o/8ierYJqmfrs",
+      "icon": "link"
+    }
+  ],
+  "downloads": {
+    "xmb10": {
+      "version": "0.0.0",
+      "file_name": "downloads/Dot Seconds Opera Marquee.bin",
+      "versionCode": 0
+    },
+    "xmb10nfc": {
+      "version": "0.0.0",
+      "file_name": "downloads/Dot Seconds Opera Marquee.bin",
+      "versionCode": 0
+    },
+    "xmb11": {
+      "version": "0.0.0",
+      "file_name": "downloads/Dot Seconds Opera Marquee.bin",
+      "versionCode": 0
+    },
+    "xmb11nfc": {
+      "version": "0.0.0",
+      "file_name": "downloads/Dot Seconds Opera Marquee.bin",
+      "versionCode": 0
+    },
+    "xmb9p": {
+      "version": "0.0.0",
+      "file_name": "downloads/Dot Seconds Opera Marquee Pro.bin",
+      "versionCode": 0
+    },
+    "xmb10p": {
+      "version": "0.0.0",
+      "file_name": "downloads/Dot Seconds Opera Marquee Pro.bin",
+      "versionCode": 0
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
