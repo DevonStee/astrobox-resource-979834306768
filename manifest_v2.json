@@ -62,6 +62,10 @@
       "en": {
         "name": "OPERA MARQUEE",
         "description": "OPERA MARQUEE — theater, colored light-bulb dot matrix\nAn experiment in dot-style animation, free to take\nCurrently supports Xiaomi Smart Band 10 / 11 / 9 Pro / 10 Pro\nTo see the animated effects, AOD and how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好"
+      },
+      "ja": {
+        "name": "劇場 OPERA MARQUEE",
+        "description": "OPERA MARQUEE — 劇場、カラフルな電球のドットマトリクス\nドット状のアニメーションを試してみました。ご自由にどうぞ\n現在 Xiaomi Smart Band 10 / 11 / 9 Pro / 10 Pro に対応しています\n動きのある効果、常時表示(AOD)、使い方は、小紅書（RedNote）の @叫我Brin就好 をご覧ください"
       }
     },
     "enableAstroBoxCreatorFeatures": true
